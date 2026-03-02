@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif;
+    background-color: #f4f6f9;
+    color: #2c3e50;
+}
+
+.navbar {
+    background-color: #1f2d3a;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #f39c12;
+}
+
+.contenedor {
+    width: 75%;
+    margin: 120px auto 60px auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+.imagen {
+    width: 80%;
+    max-width: 650px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+}
+
+.boton-principal {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #2e4053;
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    margin-top: 30px;
+    transition: 0.3s;
+    font-size: 18px;
+    width: 300px;
+}
+
+.boton-principal:hover {
+    background-color: #1c2833;
+    transform: scale(1.05);
+}
